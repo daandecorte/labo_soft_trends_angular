@@ -1,0 +1,15 @@
+<a routerLink="/todos">⬅ Back to list</a>
+
+
+@if(!loading && todo) {
+    <div>
+      <h2>Todo #{{ todo.id }}</h2>
+    
+      <p><strong>Title:</strong> {{ todo.title }}</p>
+      <p><strong>Completed:</strong> {{ todo.completed ? 'Yes' : 'No' }}</p>
+      <p><strong>User:</strong> {{ todo.userId }}</p>
+    </div>
+}
+@else {
+    <div>Loading...</div>
+}

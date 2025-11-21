@@ -1,0 +1,9 @@
+
+<h2>Todo-lijst</h2>
+<div *ngIf="loading">Laden...</div>
+<ul *ngIf="!loading">
+    <li *ngFor="let todo of todos">
+    <a [routerLink]="['/todos', todo.id]">{{ todo.title }}</a>
+    <span *ngIf="todo.completed">✔</span>
+    </li>
+</ul>

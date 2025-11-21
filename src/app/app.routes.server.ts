@@ -4,5 +4,15 @@ export const serverRoutes: ServerRoute[] = [
   {
     path: '**',
     renderMode: RenderMode.Prerender
-  }
+  },
+  {
+    path: 'todos/:id',
+    renderMode: RenderMode.Prerender,
+    async getPrerenderParams() {
+    return [
+    { id: '1' },
+      { id: '2' },
+    ];
+  },
+ },
 ];
